@@ -24,3 +24,6 @@ Add a floating **24/7 Telegram AI Receptionist & Lead-Capture Button** to any st
 ```html
 <script src="https://cdn.jsdelivr.net/gh/Jr-fernando/telegram-ai-receptionist-widget@1.1.0/widget.min.js" data-bot="AtendeBotB2BProBot" data-lang="pt" defer></script>
 ```
+
+---
+Listed & Verified on [AIToolzDir — AI Tools Directory](https://www.aitoolzdir.com)
