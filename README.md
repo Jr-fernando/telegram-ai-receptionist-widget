@@ -17,3 +17,10 @@ Add a floating **24/7 Telegram AI Receptionist & Lead-Capture Button** to any st
   defer
 ></script>
 ```
+
+
+## Global jsDelivr CDN (v1.1.0 — Dual App + Browser Zero-Install)
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/Jr-fernando/telegram-ai-receptionist-widget@1.1.0/widget.min.js" data-bot="AtendeBotB2BProBot" data-lang="pt" defer></script>
+```
